@@ -1,0 +1,65 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #040e17;
+  padding: 1rem 2rem;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 3.0rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #f89838;
+}
+
+/* 🔽 Responsive Section Added */
+.toggler {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* Show toggler and hide menu on small screens */
+@media (max-width: 768px) {
+  .toggler {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #040e17;
+    flex-direction: column;
+    width: 200px;
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+    align-items: center;
+    display: none;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+}

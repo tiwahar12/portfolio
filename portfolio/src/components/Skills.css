@@ -1,0 +1,105 @@
+.skills {
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.skills-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.skills h2 {
+  font-size: 2.5rem;
+  color: #38bdf8;
+  margin-bottom: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.skills-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.skills-list {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.skill {
+  background-color: #0f172a;
+  padding: 1rem 1.2rem;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.skill:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.3);
+}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  color: #e2e8f0;
+}
+
+.progress-bar {
+  height: 8px; /* Reduced height */
+  width: 100%;
+  background-color: #334155;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 50px;
+  transition: width 1s ease-in-out;
+}
+
+/* Colored fills using nth-child for variety */
+.skills-list .skill:nth-child(1) .progress-fill {
+  background-color: #38bdf8; /* blue */
+}
+.skills-list .skill:nth-child(2) .progress-fill {
+  background-color: #22c55e; /* green */
+}
+.skills-list .skill:nth-child(3) .progress-fill {
+  background-color: #f97316; /* orange */
+}
+.skills-list .skill:nth-child(4) .progress-fill {
+  background-color: #ec4899; /* pink */
+}
+.skills-list .skill:nth-child(5) .progress-fill {
+  background-color: #a855f7; /* purple */
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .skills-columns {
+    flex-direction: column;
+  }
+
+  .skills-list {
+    flex: 1 1 100%;
+  }
+}
+.skills-description {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: 1.1rem;
+  color: #6e6464;
+  line-height: 1.6;
+}

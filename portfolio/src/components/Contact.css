@@ -1,0 +1,129 @@
+.contact {
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding: 3rem 1rem;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 90px;
+}
+
+.contact-container {
+  max-width: 500px; /* Reduced width */
+  margin: auto;
+  background: #1e293b;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.15);
+  border: 2px solid #38bdf8; /* Added border */
+}
+
+.contact h2 {
+  font-size: 2rem;
+  color: #38bdf8;
+  margin-bottom: 0.5rem;
+}
+
+.contact p {
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  color: #cbd5e1;
+}
+
+/* Success message */
+.success-msg {
+  background-color: #22c55e;
+  color: #0f172a;
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Form Styling */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+label {
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+  color: #f1f5f9;
+  font-size: 0.9rem;
+}
+
+input,
+textarea {
+  padding: 0.6rem 0.9rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background-color: #334155;
+  color: white;
+  transition: background 0.3s ease, outline 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #38bdf8;
+  background-color: #1e293b;
+}
+
+/* Submit Button */
+.submit-btn {
+  background-color: #38bdf8;
+  color: #0f172a;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #0ea5e9;
+  transform: scale(1.03);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  .contact-container {
+    padding: 1.5rem;
+    max-width: 90%;
+  }
+
+  .contact h2 {
+    font-size: 1.7rem;
+  }
+
+  input,
+  textarea {
+    font-size: 0.9rem;
+  }
+
+  .submit-btn {
+    font-size: 0.9rem;
+  }
+}

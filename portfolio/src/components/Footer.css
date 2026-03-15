@@ -1,0 +1,30 @@
+.contact-footer {
+  margin-top: 0%;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+  text-align: center;
+  background-color: rgb(11, 11, 26);
+  border-radius: 0 0 8px 8px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.social-icons a {
+  color: #527ebc;
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #0ea5e9;
+}
+
+.contact-footer p {
+  font-size: 0.9rem;
+  color: #d5dae2;
+}

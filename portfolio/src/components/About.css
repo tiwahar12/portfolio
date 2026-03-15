@@ -1,0 +1,104 @@
+.about {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1e293b;
+}
+
+.about-container {
+  max-width: 900px;
+  width: 100%;
+  padding: 40px;
+  border: 2px solid #ddd;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  background-color: rgb(8, 32, 32);
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+  color: #9b9696;
+  text-align: center;
+}
+
+.about-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  color: #cbc4c4;
+  text-align: justify;
+}
+
+.about-content strong {
+  color: #007bff;
+  font-weight: 600;
+}
+
+/* 🔽 Responsive Design Section */
+
+/* Medium screens (Tablets) */
+@media (max-width: 992px) {
+  .about {
+    padding: 50px 15px;
+  }
+
+  .about-container {
+    padding: 30px;
+    max-width: 750px;
+  }
+
+  .about h2 {
+    font-size: 2.2rem;
+  }
+
+  .about-content p {
+    font-size: 1rem;
+  }
+}
+
+/* Small screens (Mobiles) */
+@media (max-width: 768px) {
+  .about {
+    padding: 40px 15px;
+  }
+
+  .about-container {
+    padding: 25px 20px;
+    border-radius: 12px;
+    max-width: 600px;
+  }
+
+  .about h2 {
+    font-size: 1.8rem;
+  }
+
+  .about-content p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    text-align: left;
+  }
+}
+
+/* Extra small devices (phones under 480px) */
+@media (max-width: 480px) {
+  .about {
+    padding: 30px 10px;
+  }
+
+  .about-container {
+    padding: 20px 15px;
+    max-width: 100%;
+  }
+
+  .about h2 {
+    font-size: 1.6rem;
+  }
+
+  .about-content p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+}
